@@ -1,18 +1,15 @@
 Welcome to the rutorrent-filemanager-media wiki!
 
-Screenshots and View menu:
+## Media player
 
-![menu](https://github.com/nelu/rutorrent-filemanager-media/assets/3987091/4f9e9418-3091-4f31-bdf4-3549560b13be)
-![files-tab-integration](https://github.com/nelu/rutorrent-filemanager-media/assets/3987091/414db814-f4e4-4ece-bcb3-a83ea1dd2f10)
-
-Screenshots
-
-![screenshots](https://github.com/nelu/rutorrent-filemanager-media/assets/3987091/ae027bbf-3f23-48a4-9f90-d3b645de971d)
-![ffmpeg-screenshots](https://github.com/nelu/rutorrent-filemanager-media/assets/3987091/1ffee760-aac5-443c-86e9-68a01353d2b7)
+![image](https://github.com/user-attachments/assets/b295ed9e-7254-4f2e-a3c0-5f0489f4e3c9)
+![image](https://github.com/user-attachments/assets/fdc70422-546c-4f23-a0ab-1fb98a382324)
+![image](https://github.com/user-attachments/assets/97652fed-19c1-46cf-8b39-fb2f3fba1bdf)
+![image](https://github.com/user-attachments/assets/3038b13c-9023-4cb0-a292-0bda0fbb7404)
 
 
-View
+## Screenshots creation:
 
-![view-audio](https://github.com/nelu/rutorrent-filemanager-media/assets/3987091/51f4e138-0d51-442f-a2e9-b9ebfaa7647b)
-![view-image](https://github.com/nelu/rutorrent-filemanager-media/assets/3987091/9f91473e-6869-4064-8407-082d17b90bab)
-![view-video](https://github.com/nelu/rutorrent-filemanager-media/assets/3987091/7862cc26-542b-4080-b988-315a43475473)
+![image](https://github.com/user-attachments/assets/276c807d-0db2-45e1-98d5-dc092862e0c8)
+![image](https://github.com/user-attachments/assets/b36cfc39-bafc-4b42-abef-1f999affae65)
+
